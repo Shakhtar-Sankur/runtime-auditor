@@ -15,8 +15,8 @@ Most tests that compare engines can only say that two of them disagree. Here the
 
 "New" means no earlier report was found in that project's issue tracker. Neither finding has been confirmed by its maintainers yet.
 
-- [LiteRT: int16 totals overflow](findings/litert-int16-accumulator/)
-- [ONNX Runtime: `Div` crash](findings/onnxruntime-int-div-crash/)
+- [LiteRT: int16 totals overflow](findings/litert-int16-accumulator/), reported as [google-ai-edge/LiteRT#13504](https://github.com/google-ai-edge/LiteRT/issues/13504)
+- [ONNX Runtime: `Div` crash](findings/onnxruntime-int-div-crash/), reported as [microsoft/onnxruntime#34947](https://github.com/microsoft/onnxruntime/issues/34947)
 
 ## What was not counted as a bug
 

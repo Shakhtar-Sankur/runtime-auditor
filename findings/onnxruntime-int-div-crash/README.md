@@ -1,6 +1,6 @@
 # ONNX Runtime: integer Div of the minimum value by -1 kills the process
 
-**Status:** found 26 December 2026 in onnxruntime 1.32.0 (CPU, x86-64); the same code is on `main` that day. Not yet confirmed by the ONNX Runtime team.
+**Status:** found 26 December 2026 in onnxruntime 1.32.0 (CPU, x86-64); the same code is on `main` that day. Reported as [microsoft/onnxruntime#34947](https://github.com/microsoft/onnxruntime/issues/34947); not yet confirmed by the ONNX Runtime team.
 
 | Input | int32 | int64 |
 |---|---|---|

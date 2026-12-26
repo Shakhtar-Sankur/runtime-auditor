@@ -1,6 +1,6 @@
 # LiteRT: int16 average pooling, mean and sum overflow a 32-bit total
 
-**Status:** found 26 December 2026 in ai-edge-litert 2.5.0; the same code is on `main` that day. Not yet confirmed by the LiteRT team.
+**Status:** found 26 December 2026 in ai-edge-litert 2.5.0; the same code is on `main` that day. Reported as [google-ai-edge/LiteRT#13504](https://github.com/google-ai-edge/LiteRT/issues/13504); not yet confirmed by the LiteRT team.
 
 | Input (every pixel the same) | Correct mean | AVERAGE_POOL_2D | MEAN |
 |---|---:|---:|---:|
