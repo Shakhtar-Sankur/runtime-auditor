@@ -1,0 +1,13 @@
+onnxruntime 1.32.0
+int8  Div(-128, -1) -> -128
+int8  Mod(-128, -1) -> 0
+int8  Div(7, 0) -> clean error: Integer division by zero
+int16 Div(-32768, -1) -> -32768
+int16 Mod(-32768, -1) -> 0
+int16 Div(7, 0) -> clean error: Integer division by zero
+int32 Div(-2147483648, -1) -> process killed by SIGFPE
+int32 Mod(-2147483648, -1) -> 0
+int32 Div(7, 0) -> clean error: Integer division by zero
+int64 Div(-9223372036854775808, -1) -> process killed by SIGFPE
+int64 Mod(-9223372036854775808, -1) -> 0
+int64 Div(7, 0) -> clean error: Integer division by zero

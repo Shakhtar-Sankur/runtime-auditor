@@ -1,0 +1,19 @@
+mlx seed 0 exact comparisons 153925 {'sum': 4392, 'max': 4392, 'min': 4392, 'argmax': 4392, 'argmin': 4392, 'prod': 4392, 'sort': 19640, 'cumsum': 78560, 'less': 2096, 'equal': 2096, 'greater': 2096, 'and': 2096, 'xor': 2096, 'shr': 2096, 'pow': 2880, 'clip': 1834, 'cast': 11784, 'shl': 299}
+NOT RUN
+   ('sum', 'int8') returned int32
+   ('prod', 'int8') returned int32
+   ('matmul', 'int8') [matmul] Only inexact types are supported but int8 and int8 were provided which results in int8, which is not 
+   ('sum', 'uint8') returned uint32
+   ('prod', 'uint8') returned uint32
+   ('matmul', 'uint8') [matmul] Only inexact types are supported but uint8 and uint8 were provided which results in uint8, which is n
+   ('sum', 'int16') returned int32
+   ('prod', 'int16') returned int32
+   ('matmul', 'int16') [matmul] Only inexact types are supported but int16 and int16 were provided which results in int16, which is n
+   ('sum', 'uint16') returned uint32
+   ('prod', 'uint16') returned uint32
+   ('matmul', 'uint16') [matmul] Only inexact types are supported but uint16 and uint16 were provided which results in uint16, which i
+   ('matmul', 'int32') [matmul] Only inexact types are supported but int32 and int32 were provided which results in int32, which is n
+   ('matmul', 'uint32') [matmul] Only inexact types are supported but uint32 and uint32 were provided which results in uint32, which i
+   ('matmul', 'int64') [matmul] Only inexact types are supported but int64 and int64 were provided which results in int64, which is n
+   ('clip', 'uint64') std::bad_cast
+   ('matmul', 'uint64') [matmul] Only inexact types are supported but uint64 and uint64 were provided which results in uint64, which i

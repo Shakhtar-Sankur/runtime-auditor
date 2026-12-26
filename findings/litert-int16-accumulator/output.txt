@@ -1,0 +1,20 @@
+ai-edge-litert 2.5.0
+operator         type    every pixel         H x W    pixels   mean returned (reference, optimised, xnnpack)
+AVERAGE_POOL_2D  int16        -32768     256 x 256     65536   [32767, 32767, 32767]   WRONG
+MEAN             int16        -32768     256 x 256     65536   [-32768, -32768, -32768]
+AVERAGE_POOL_2D  int16         32767     2 x 32769     65538   [-32766, -32766, -32766]   WRONG
+MEAN             int16         32767     2 x 32769     65538   [32767, 32767, 32767]
+AVERAGE_POOL_2D  int16         16384     512 x 512    262144   [0, 0, 0]   WRONG
+MEAN             int16         16384     512 x 512    262144   [0, 0, 0]   WRONG
+AVERAGE_POOL_2D  int16          8000     512 x 512    262144   [8000, 8000, 8000]
+MEAN             int16          8000     512 x 512    262144   [8000, 8000, 8000]
+AVERAGE_POOL_2D  int16          8200     512 x 512    262144   [-8184, -8184, -8184]   WRONG
+MEAN             int16          8200     512 x 512    262144   [-8184, -8184, -8184]   WRONG
+AVERAGE_POOL_2D  int8           -128   4096 x 4096  16777216   [127, 127, 127]   WRONG
+MEAN             int8           -128   4096 x 4096  16777216   [-128, -128, -128]
+AVERAGE_POOL_2D  int8           -128   4096 x 4097  16781312   [-127, -127, -127]
+MEAN             int8           -128   4096 x 4097  16781312   [127, 127, 127]   WRONG
+AVERAGE_POOL_2D  uint8           255   2902 x 2901   8418702   [0, 255, 255]   WRONG
+MEAN             uint8           255   2902 x 2901   8418702   [255, 255, 255]
+AVERAGE_POOL_2D  uint8           255   2902 x 2903   8424506   [0, 255, 255]   WRONG
+MEAN             uint8           255   2902 x 2903   8424506   [0, 0, 0]   WRONG

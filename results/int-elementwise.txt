@@ -1,0 +1,13 @@
+checked {'MLX': 17337, 'ORT': 16327}
+
+WRONG (exact answer fits the type):
+
+not run / other type:
+   ('ORT', 'neg', 'uint8', '[ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Ty')
+   ('ORT', 'max', 'int16', '[ONNXRuntimeError] : 9 : NOT_IMPLEMENTED : Could not find an implement')
+   ('ORT', 'min', 'int16', '[ONNXRuntimeError] : 9 : NOT_IMPLEMENTED : Could not find an implement')
+   ('ORT', 'max', 'uint16', '[ONNXRuntimeError] : 9 : NOT_IMPLEMENTED : Could not find an implement')
+   ('ORT', 'min', 'uint16', '[ONNXRuntimeError] : 9 : NOT_IMPLEMENTED : Could not find an implement')
+   ('ORT', 'neg', 'uint16', '[ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Ty')
+   ('ORT', 'neg', 'uint32', '[ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Ty')
+   ('ORT', 'neg', 'uint64', '[ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Ty')

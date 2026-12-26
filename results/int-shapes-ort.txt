@@ -1,0 +1,52 @@
+ort seed 0 exact comparisons 69466 {'max': 2196, 'min': 2196, 'argmax': 2196, 'argmin': 2196, 'sort': 12275, 'less': 2096, 'equal': 2096, 'greater': 2096, 'and': 2096, 'xor': 2096, 'clip': 1572, 'cast': 11784, 'shr': 1048, 'shl': 189, 'sum': 1098, 'prod': 1098, 'cumsum': 19640, 'pow': 822, 'matmul': 676}
+WRONG
+    ('sum', 'int64')
+    545
+    ({'ax': 0}, (1,), (), [], '-9223372036854775807', '-9223372036854775808')
+    ({'ax': 0}, (7,), (), [], '1858402697835577440', '1858402697835577344')
+WRONG
+    ('pow', 'int64 large base')
+    76
+    ({}, (1,), (0,), ['-9043142244135914039', '1'], '-9043142244135914039', '-9043142244135914496')
+    ({}, (9,), (0,), ['7408602112087625651', '1'], '7408602112087625651', '7408602112087625728')
+NOT RUN
+   ('sum', 'int8') [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Type Error: Type 'tensor(int8)' of input p
+   ('prod', 'int8') [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Type Error: Type 'tensor(int8)' of input p
+   ('cumsum', 'int8') [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Type Error: Type 'tensor(int8)' of input p
+   ('shr', 'int8') [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Type Error: Type 'tensor(int8)' of input p
+   ('shl', 'int8') [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Type Error: Type 'tensor(int8)' of input p
+   ('pow', 'int8') [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Type Error: Type 'tensor(int8)' of input p
+   ('pow', 'int8 large base') [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Type Error: Type 'tensor(int8)' of input p
+   ('matmul', 'int8') [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Type Error: Type 'tensor(int8)' of input p
+   ('sum', 'uint8') [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Type Error: Type 'tensor(uint8)' of input 
+   ('prod', 'uint8') [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Type Error: Type 'tensor(uint8)' of input 
+   ('cumsum', 'uint8') [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Type Error: Type 'tensor(uint8)' of input 
+   ('pow', 'uint8') [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Type Error: Type 'tensor(uint8)' of input 
+   ('pow', 'uint8 large base') [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Type Error: Type 'tensor(uint8)' of input 
+   ('matmul', 'uint8') [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Type Error: Type 'tensor(uint8)' of input 
+   ('sum', 'int16') [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Type Error: Type 'tensor(int16)' of input 
+   ('max', 'int16') [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Type Error: Type 'tensor(int16)' of input 
+   ('min', 'int16') [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Type Error: Type 'tensor(int16)' of input 
+   ('argmax', 'int16') [ONNXRuntimeError] : 9 : NOT_IMPLEMENTED : Could not find an implementation for ArgMax(13) node with name ''
+   ('argmin', 'int16') [ONNXRuntimeError] : 9 : NOT_IMPLEMENTED : Could not find an implementation for ArgMin(13) node with name ''
+   ('prod', 'int16') [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Type Error: Type 'tensor(int16)' of input 
+   ('cumsum', 'int16') [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Type Error: Type 'tensor(int16)' of input 
+   ('shr', 'int16') [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Type Error: Type 'tensor(int16)' of input 
+   ('shl', 'int16') [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Type Error: Type 'tensor(int16)' of input 
+   ('pow', 'int16') [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Type Error: Type 'tensor(int16)' of input 
+   ('pow', 'int16 large base') [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Type Error: Type 'tensor(int16)' of input 
+   ('clip', 'int16') [ONNXRuntimeError] : 9 : NOT_IMPLEMENTED : Could not find an implementation for Where(16) node with name ''
+   ('matmul', 'int16') [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Type Error: Type 'tensor(int16)' of input 
+   ('sum', 'uint16') [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Type Error: Type 'tensor(uint16)' of input
+   ('max', 'uint16') [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Type Error: Type 'tensor(uint16)' of input
+   ('min', 'uint16') [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Type Error: Type 'tensor(uint16)' of input
+   ('argmax', 'uint16') [ONNXRuntimeError] : 9 : NOT_IMPLEMENTED : Could not find an implementation for ArgMax(13) node with name ''
+   ('argmin', 'uint16') [ONNXRuntimeError] : 9 : NOT_IMPLEMENTED : Could not find an implementation for ArgMin(13) node with name ''
+   ('prod', 'uint16') [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Type Error: Type 'tensor(uint16)' of input
+   ('sort', 'uint16') [ONNXRuntimeError] : 9 : NOT_IMPLEMENTED : Could not find an implementation for TopK(11) node with name ''
+   ('cumsum', 'uint16') [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Type Error: Type 'tensor(uint16)' of input
+   ('pow', 'uint16') [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Type Error: Type 'tensor(uint16)' of input
+   ('pow', 'uint16 large base') [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Type Error: Type 'tensor(uint16)' of input
+   ('clip', 'uint16') [ONNXRuntimeError] : 9 : NOT_IMPLEMENTED : Could not find an implementation for Where(16) node with name ''
+   ('matmul', 'uint16') [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Type Error: Type 'tensor(uint16)' of input
+   ('shr', 'int32') [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. Type Error: Type 'tensor(int32)' of input 

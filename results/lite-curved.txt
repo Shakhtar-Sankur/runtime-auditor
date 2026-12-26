@@ -1,0 +1,296 @@
+total 883575
+ABS             int16 optimised  n=  7710 worst=    0.500 models>1.01:   0 
+ABS             int16 reference  n=  7710 worst=    0.500 models>1.01:   0 
+ABS             int16 xnnpack    n=  7710 worst=    0.500 models>1.01:   0 
+ABS             int8  optimised  n=  7710 worst=    0.500 models>1.01:   0 
+ABS             int8  reference  n=  7710 worst=    0.500 models>1.01:   0 
+ABS             int8  xnnpack    n=  7710 worst=    0.500 models>1.01:   0 
+AVERAGE_POOL_2D int16 optimised  n=  3933 worst=    0.500 models>1.01:   0 
+AVERAGE_POOL_2D int16 reference  n=  3933 worst=    0.500 models>1.01:   0 
+AVERAGE_POOL_2D int16 xnnpack    n=  3933 worst=    0.500 models>1.01:   0 
+AVERAGE_POOL_2D int8  optimised  n=  4317 worst=    0.500 models>1.01:   0 
+AVERAGE_POOL_2D int8  reference  n=  4317 worst=    0.500 models>1.01:   0 
+AVERAGE_POOL_2D int8  xnnpack    n=  4317 worst=    0.500 models>1.01:   0 
+AVERAGE_POOL_2D uint8 optimised  n=  3345 worst=    0.500 models>1.01:   0 
+AVERAGE_POOL_2D uint8 reference  n=  3345 worst=    0.500 models>1.01:   0 
+AVERAGE_POOL_2D uint8 xnnpack    n=  3345 worst=    0.500 models>1.01:   0 
+BATCH_MATMUL    int16 optimised  n=  1200 worst=    1.004 models>1.01:   0 
+BATCH_MATMUL    int16 reference  n=  1200 worst=    1.004 models>1.01:   0 
+BATCH_MATMUL    int16 xnnpack    n=  1200 worst=    1.004 models>1.01:   0 
+BATCH_MATMUL    int8  optimised  n=  1200 worst=    0.501 models>1.01:   0 
+BATCH_MATMUL    int8  reference  n=  1200 worst=    0.501 models>1.01:   0 
+BATCH_MATMUL    int8  xnnpack    n=  1200 worst=    0.501 models>1.01:   0 
+CONV_2D         int16 optimised  n=  3750 worst=    0.955 models>1.01:   0 
+CONV_2D         int16 reference  n=  3750 worst=    0.955 models>1.01:   0 
+CONV_2D         int16 xnnpack    n=  3750 worst=    0.955 models>1.01:   0 
+CONV_2D         int8  optimised  n=  3750 worst=    0.500 models>1.01:   0 
+CONV_2D         int8  reference  n=  3750 worst=    0.500 models>1.01:   0 
+CONV_2D         int8  xnnpack    n=  3750 worst=    0.500 models>1.01:   0 
+DEPTHWISE_CONV_2Dint16 optimised  n=  6000 worst=    1.131 models>1.01:   2 ((0, 0, 0, 4), 22146.868755046424, 22148, {'s1': 0.003589767962694168, 'os': 0.02333173155784607, 'z': (0, 0)}, [17840])
+DEPTHWISE_CONV_2Dint16 reference  n=  6000 worst=    1.131 models>1.01:   2 ((0, 0, 0, 4), 22146.868755046424, 22148, {'s1': 0.003589767962694168, 'os': 0.02333173155784607, 'z': (0, 0)}, [17840])
+DEPTHWISE_CONV_2Dint16 xnnpack    n=  6000 worst=    1.131 models>1.01:   2 ((0, 0, 0, 4), 22146.868755046424, 22148, {'s1': 0.003589767962694168, 'os': 0.02333173155784607, 'z': (0, 0)}, [17840])
+DEPTHWISE_CONV_2Dint8  optimised  n=  6000 worst=    0.504 models>1.01:   0 
+DEPTHWISE_CONV_2Dint8  reference  n=  6000 worst=    0.506 models>1.01:   0 
+DEPTHWISE_CONV_2Dint8  xnnpack    n=  6000 worst=    0.500 models>1.01:   0 
+DIV plain       int32 optimised  n=  1830 worst=    0.000 models>1.01:   0 
+DIV plain       int32 reference  n=  1830 worst=    0.000 models>1.01:   0 
+DIV plain       int32 xnnpack    n=  1830 worst=    0.000 models>1.01:   0 
+EXP             int16 optimised  n=  7710 worst=    4.232 models>1.01:  30 ((0, 144), 28578.232282051213, 28574, {'s': 0.00012207217517357137, 'os': 0.0017957146046683192, 'z': (0, 0)}, [32260])
+EXP             int16 reference  n=  7710 worst=    4.232 models>1.01:  30 ((0, 144), 28578.232282051213, 28574, {'s': 0.00012207217517357137, 'os': 0.0017957146046683192, 'z': (0, 0)}, [32260])
+EXP             int16 xnnpack    n=  7710 worst=    4.232 models>1.01:  30 ((0, 144), 28578.232282051213, 28574, {'s': 0.00012207217517357137, 'os': 0.0017957146046683192, 'z': (0, 0)}, [32260])
+EXP             int8  optimised  n=  7710 worst=    0.500 models>1.01:   0 
+EXP             int8  reference  n=  7710 worst=    0.500 models>1.01:   0 
+EXP             int8  xnnpack    n=  7710 worst=    0.500 models>1.01:   0 
+FLOOR_DIV plain int16 optimised  n=  1830 worst=    0.000 models>1.01:   0 
+FLOOR_DIV plain int16 reference  n=  1830 worst=    0.000 models>1.01:   0 
+FLOOR_DIV plain int16 xnnpack    n=  1830 worst=    0.000 models>1.01:   0 
+FLOOR_DIV plain int32 optimised  n=  1830 worst=    0.000 models>1.01:   0 
+FLOOR_DIV plain int32 reference  n=  1830 worst=    0.000 models>1.01:   0 
+FLOOR_DIV plain int32 xnnpack    n=  1830 worst=    0.000 models>1.01:   0 
+FLOOR_DIV plain int8  optimised  n=  1830 worst=    0.000 models>1.01:   0 
+FLOOR_DIV plain int8  reference  n=  1830 worst=    0.000 models>1.01:   0 
+FLOOR_DIV plain int8  xnnpack    n=  1830 worst=    0.000 models>1.01:   0 
+FLOOR_MOD plain int16 optimised  n=  1830 worst=    0.000 models>1.01:   0 
+FLOOR_MOD plain int16 reference  n=  1830 worst=    0.000 models>1.01:   0 
+FLOOR_MOD plain int16 xnnpack    n=  1830 worst=    0.000 models>1.01:   0 
+FLOOR_MOD plain int32 optimised  n=  1830 worst=    0.000 models>1.01:   0 
+FLOOR_MOD plain int32 reference  n=  1830 worst=    0.000 models>1.01:   0 
+FLOOR_MOD plain int32 xnnpack    n=  1830 worst=    0.000 models>1.01:   0 
+FLOOR_MOD plain int64 optimised  n=  1830 worst=    0.000 models>1.01:   0 
+FLOOR_MOD plain int64 reference  n=  1830 worst=    0.000 models>1.01:   0 
+FLOOR_MOD plain int64 xnnpack    n=  1830 worst=    0.000 models>1.01:   0 
+FLOOR_MOD plain int8  optimised  n=  1830 worst=    0.000 models>1.01:   0 
+FLOOR_MOD plain int8  reference  n=  1830 worst=    0.000 models>1.01:   0 
+FLOOR_MOD plain int8  xnnpack    n=  1830 worst=    0.000 models>1.01:   0 
+GELU            int16 optimised  n=  7710 worst=    1.998 models>1.01:  30 ((0, 132), 1178.997974103364, 1177, {'s': 0.00048828125, 'os': 0.0005447798757813871, 'z': (0, 0)}, [1662])
+GELU            int16 reference  n=  7710 worst=    1.998 models>1.01:  30 ((0, 132), 1178.997974103364, 1177, {'s': 0.00048828125, 'os': 0.0005447798757813871, 'z': (0, 0)}, [1662])
+GELU            int16 xnnpack    n=  7710 worst=    1.998 models>1.01:  30 ((0, 132), 1178.997974103364, 1177, {'s': 0.00048828125, 'os': 0.0005447798757813871, 'z': (0, 0)}, [1662])
+GELU            int8  optimised  n=  7710 worst=    0.500 models>1.01:   0 
+GELU            int8  reference  n=  7710 worst=    0.500 models>1.01:   0 
+GELU            int8  xnnpack    n=  7710 worst=    0.500 models>1.01:   0 
+GELU            uint8 optimised  n=  7710 worst=    0.500 models>1.01:   0 
+GELU            uint8 reference  n=  7710 worst=    0.500 models>1.01:   0 
+GELU            uint8 xnnpack    n=  7710 worst=    0.500 models>1.01:   0 
+LEAKY_RELU      int16 optimised  n=  7710 worst=    0.750 models>1.01:   0 
+LEAKY_RELU      int16 reference  n=  7710 worst=    0.750 models>1.01:   0 
+LEAKY_RELU      int16 xnnpack    n=  7710 worst=    0.750 models>1.01:   0 
+LEAKY_RELU      int8  optimised  n=  7710 worst=    0.749 models>1.01:   0 
+LEAKY_RELU      int8  reference  n=  7710 worst=    0.749 models>1.01:   0 
+LEAKY_RELU      int8  xnnpack    n=  7710 worst=    0.840 models>1.01:   0 
+LEAKY_RELU      uint8 optimised  n=  7710 worst=    0.747 models>1.01:   0 
+LEAKY_RELU      uint8 reference  n=  7710 worst=    0.747 models>1.01:   0 
+LEAKY_RELU      uint8 xnnpack    n=  7710 worst=    0.832 models>1.01:   0 
+LOG             int16 optimised  n=  7710 worst=12196.845 models>1.01:  30 ((0, 231), -12321.155289999673, -24518, {'s': 0.0009765625, 'os': 0.0003375400265213102, 'z': (0, 0)}, [16])
+LOG             int16 reference  n=  7710 worst=12196.845 models>1.01:  30 ((0, 231), -12321.155289999673, -24518, {'s': 0.0009765625, 'os': 0.0003375400265213102, 'z': (0, 0)}, [16])
+LOG             int16 xnnpack    n=  7710 worst=12196.845 models>1.01:  30 ((0, 231), -12321.155289999673, -24518, {'s': 0.0009765625, 'os': 0.0003375400265213102, 'z': (0, 0)}, [16])
+LOG             int8  optimised  n=  7710 worst=    0.500 models>1.01:   0 
+LOG             int8  reference  n=  7710 worst=    0.500 models>1.01:   0 
+LOG             int8  xnnpack    n=  7710 worst=    0.500 models>1.01:   0 
+LOGISTIC        int16 optimised  n=  7710 worst=    6.375 models>1.01:  12 ((0, 141), 6845.37461551256, 6839, {'s': 0.000244140625, 'os': 3.0517578125e-05, 'z': (0, 0)}, [-5454])
+LOGISTIC        int16 reference  n=  7710 worst=    1.130 models>1.01:   3 ((0, 126), 24996.86957826111, 24998, {'s': 0.0001220703125, 'os': 3.0517578125e-05, 'z': (0, 0)}, [9571])
+LOGISTIC        int16 xnnpack    n=  7710 worst=    6.375 models>1.01:  12 ((0, 141), 6845.37461551256, 6839, {'s': 0.000244140625, 'os': 3.0517578125e-05, 'z': (0, 0)}, [-5454])
+LOGISTIC        int8  optimised  n=  7710 worst=    0.500 models>1.01:   0 
+LOGISTIC        int8  reference  n=  7710 worst=    0.500 models>1.01:   0 
+LOGISTIC        int8  xnnpack    n=  7710 worst=    0.500 models>1.01:   0 
+LOGISTIC        uint8 optimised  n=  7710 worst=    0.500 models>1.01:   0 
+LOGISTIC        uint8 reference  n=  7710 worst=    0.500 models>1.01:   0 
+LOGISTIC        uint8 xnnpack    n=  7710 worst=    0.500 models>1.01:   0 
+MAXIMUM plain   int16 optimised  n=  1830 worst=    0.000 models>1.01:   0 
+MAXIMUM plain   int16 reference  n=  1830 worst=    0.000 models>1.01:   0 
+MAXIMUM plain   int16 xnnpack    n=  1830 worst=    0.000 models>1.01:   0 
+MAXIMUM plain   int32 optimised  n=  1830 worst=    0.000 models>1.01:   0 
+MAXIMUM plain   int32 reference  n=  1830 worst=    0.000 models>1.01:   0 
+MAXIMUM plain   int32 xnnpack    n=  1830 worst=    0.000 models>1.01:   0 
+MAXIMUM plain   int64 optimised  n=  1830 worst=    0.000 models>1.01:   0 
+MAXIMUM plain   int64 reference  n=  1830 worst=    0.000 models>1.01:   0 
+MAXIMUM plain   int64 xnnpack    n=  1830 worst=    0.000 models>1.01:   0 
+MAXIMUM plain   int8  optimised  n=  1830 worst=    0.000 models>1.01:   0 
+MAXIMUM plain   int8  reference  n=  1830 worst=    0.000 models>1.01:   0 
+MAXIMUM plain   int8  xnnpack    n=  1830 worst=    0.000 models>1.01:   0 
+MAXIMUM plain   uint8 optimised  n=  1830 worst=    0.000 models>1.01:   0 
+MAXIMUM plain   uint8 reference  n=  1830 worst=    0.000 models>1.01:   0 
+MAXIMUM plain   uint8 xnnpack    n=  1830 worst=    0.000 models>1.01:   0 
+MINIMUM plain   int16 optimised  n=  1830 worst=    0.000 models>1.01:   0 
+MINIMUM plain   int16 reference  n=  1830 worst=    0.000 models>1.01:   0 
+MINIMUM plain   int16 xnnpack    n=  1830 worst=    0.000 models>1.01:   0 
+MINIMUM plain   int32 optimised  n=  1830 worst=    0.000 models>1.01:   0 
+MINIMUM plain   int32 reference  n=  1830 worst=    0.000 models>1.01:   0 
+MINIMUM plain   int32 xnnpack    n=  1830 worst=    0.000 models>1.01:   0 
+MINIMUM plain   int64 optimised  n=  1830 worst=    0.000 models>1.01:   0 
+MINIMUM plain   int64 reference  n=  1830 worst=    0.000 models>1.01:   0 
+MINIMUM plain   int64 xnnpack    n=  1830 worst=    0.000 models>1.01:   0 
+MINIMUM plain   int8  optimised  n=  1830 worst=    0.000 models>1.01:   0 
+MINIMUM plain   int8  reference  n=  1830 worst=    0.000 models>1.01:   0 
+MINIMUM plain   int8  xnnpack    n=  1830 worst=    0.000 models>1.01:   0 
+MINIMUM plain   uint8 optimised  n=  1830 worst=    0.000 models>1.01:   0 
+MINIMUM plain   uint8 reference  n=  1830 worst=    0.000 models>1.01:   0 
+MINIMUM plain   uint8 xnnpack    n=  1830 worst=    0.000 models>1.01:   0 
+REDUCE_MAX plainint16 optimised  n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_MAX plainint16 reference  n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_MAX plainint16 xnnpack    n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_MAX plainint32 optimised  n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_MAX plainint32 reference  n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_MAX plainint32 xnnpack    n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_MAX plainint64 optimised  n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_MAX plainint64 reference  n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_MAX plainint64 xnnpack    n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_MAX plainint8  optimised  n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_MAX plainint8  reference  n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_MAX plainint8  xnnpack    n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_MAX plainuint8 optimised  n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_MAX plainuint8 reference  n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_MAX plainuint8 xnnpack    n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_MIN plainint16 optimised  n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_MIN plainint16 reference  n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_MIN plainint16 xnnpack    n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_MIN plainint32 optimised  n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_MIN plainint32 reference  n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_MIN plainint32 xnnpack    n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_MIN plainint64 optimised  n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_MIN plainint64 reference  n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_MIN plainint64 xnnpack    n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_MIN plainint8  optimised  n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_MIN plainint8  reference  n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_MIN plainint8  xnnpack    n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_MIN plainuint8 optimised  n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_MIN plainuint8 reference  n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_MIN plainuint8 xnnpack    n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_PROD plainint16 optimised  n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_PROD plainint16 reference  n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_PROD plainint16 xnnpack    n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_PROD plainint32 optimised  n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_PROD plainint32 reference  n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_PROD plainint32 xnnpack    n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_PROD plainint64 optimised  n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_PROD plainint64 reference  n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_PROD plainint64 xnnpack    n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_PROD plainint8  optimised  n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_PROD plainint8  reference  n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_PROD plainint8  xnnpack    n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_PROD plainuint8 optimised  n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_PROD plainuint8 reference  n=    90 worst=    0.000 models>1.01:   0 
+REDUCE_PROD plainuint8 xnnpack    n=    90 worst=    0.000 models>1.01:   0 
+RELU            int16 optimised  n=  7710 worst=    0.500 models>1.01:   0 
+RELU            int16 reference  n=  7710 worst=    0.500 models>1.01:   0 
+RELU            int16 xnnpack    n=  7710 worst=    0.500 models>1.01:   0 
+RELU            int8  optimised  n=  7710 worst=    0.500 models>1.01:   0 
+RELU            int8  reference  n=  7710 worst=    0.500 models>1.01:   0 
+RELU            int8  xnnpack    n=  7710 worst=    0.500 models>1.01:   0 
+RELU            uint8 optimised  n=  7710 worst=    0.499 models>1.01:   0 
+RELU            uint8 reference  n=  7710 worst=    0.499 models>1.01:   0 
+RELU            uint8 xnnpack    n=  7710 worst=    0.499 models>1.01:   0 
+RELU6           int16 optimised  n=  7710 worst=    0.500 models>1.01:   0 
+RELU6           int16 reference  n=  7710 worst=    0.500 models>1.01:   0 
+RELU6           int16 xnnpack    n=  7710 worst=    0.500 models>1.01:   0 
+RELU6           int8  optimised  n=  7710 worst=    0.500 models>1.01:   0 
+RELU6           int8  reference  n=  7710 worst=    0.500 models>1.01:   0 
+RELU6           int8  xnnpack    n=  7710 worst=    0.500 models>1.01:   0 
+RELU6           uint8 optimised  n=  7710 worst=    0.500 models>1.01:   0 
+RELU6           uint8 reference  n=  7710 worst=    0.500 models>1.01:   0 
+RELU6           uint8 xnnpack    n=  7710 worst=    0.500 models>1.01:   0 
+RSQRT           int16 optimised  n=  7710 worst=16671.581 models>1.01:  30 ((0, 39), 4556.419366995415, 21228, {'s': 0.000244140625, 'os': 0.002928817877545953, 'z': (0, 0)}, [23])
+RSQRT           int16 reference  n=  7710 worst=16671.581 models>1.01:  30 ((0, 39), 4556.419366995415, 21228, {'s': 0.000244140625, 'os': 0.002928817877545953, 'z': (0, 0)}, [23])
+RSQRT           int16 xnnpack    n=  7710 worst=16671.581 models>1.01:  30 ((0, 39), 4556.419366995415, 21228, {'s': 0.000244140625, 'os': 0.002928817877545953, 'z': (0, 0)}, [23])
+RSQRT           int8  optimised  n=  7710 worst=    0.500 models>1.01:   0 
+RSQRT           int8  reference  n=  7710 worst=    0.500 models>1.01:   0 
+RSQRT           int8  xnnpack    n=  7710 worst=    0.500 models>1.01:   0 
+SOFTMAX         int16 optimised  n=   990 worst=   20.000 models>1.01:  22 ((0, 7), 32767.0, 32747, {'s': 0.000592757307458669, 'beta': 1.7182588577270508}, [32767])
+SOFTMAX         int16 reference  n=   990 worst=   20.000 models>1.01:  22 ((0, 7), 32767.0, 32747, {'s': 0.000592757307458669, 'beta': 1.7182588577270508}, [32767])
+SOFTMAX         int16 xnnpack    n=   990 worst=   20.000 models>1.01:  22 ((0, 7), 32767.0, 32747, {'s': 0.000592757307458669, 'beta': 1.7182588577270508}, [32767])
+SOFTMAX         int8  optimised  n=   990 worst=    0.500 models>1.01:   0 
+SOFTMAX         int8  reference  n=   990 worst=    0.500 models>1.01:   0 
+SOFTMAX         int8  xnnpack    n=   990 worst=    0.500 models>1.01:   0 
+SOFTMAX         uint8 optimised  n=   990 worst=    0.498 models>1.01:   0 
+SOFTMAX         uint8 reference  n=   990 worst=    0.498 models>1.01:   0 
+SOFTMAX         uint8 xnnpack    n=   990 worst=    0.498 models>1.01:   0 
+SQRT            int16 optimised  n=  7710 worst=    1.000 models>1.01:   0 
+SQRT            int16 reference  n=  7710 worst=    1.000 models>1.01:   0 
+SQRT            int16 xnnpack    n=  7710 worst=    1.000 models>1.01:   0 
+SQRT            int8  optimised  n=  7710 worst=    1.000 models>1.01:   0 
+SQRT            int8  reference  n=  7710 worst=    1.000 models>1.01:   0 
+SQRT            int8  xnnpack    n=  7710 worst=    1.000 models>1.01:   0 
+SQUARED_DIFFERENCEint8  optimised  n=  7710 worst=    0.514 models>1.01:   0 
+SQUARED_DIFFERENCEint8  reference  n=  7710 worst=    0.514 models>1.01:   0 
+SQUARED_DIFFERENCEint8  xnnpack    n=  7710 worst=    0.514 models>1.01:   0 
+SUM plain       int32 optimised  n=    90 worst=    0.000 models>1.01:   0 
+SUM plain       int32 reference  n=    90 worst=    0.000 models>1.01:   0 
+SUM plain       int32 xnnpack    n=    90 worst=    0.000 models>1.01:   0 
+SUM plain       int64 optimised  n=    90 worst=    0.000 models>1.01:   0 
+SUM plain       int64 reference  n=    90 worst=    0.000 models>1.01:   0 
+SUM plain       int64 xnnpack    n=    90 worst=    0.000 models>1.01:   0 
+TANH            int16 optimised  n=  7710 worst=   10.840 models>1.01:  29 ((0, 71), 26294.839623524393, 26284, {'s': 0.000244140625, 'os': 3.0517578125e-05, 'z': (0, 0)}, [4528])
+TANH            int16 reference  n=  7710 worst=    2.279 models>1.01:  21 ((0, 216), 9308.720741324712, 9311, {'s': 0.0001220703125, 'os': 3.0517578125e-05, 'z': (0, 0)}, [2393])
+TANH            int16 xnnpack    n=  7710 worst=   10.840 models>1.01:  29 ((0, 71), 26294.839623524393, 26284, {'s': 0.000244140625, 'os': 3.0517578125e-05, 'z': (0, 0)}, [4528])
+TANH            int8  optimised  n=  7710 worst=    0.500 models>1.01:   0 
+TANH            int8  reference  n=  7710 worst=    0.500 models>1.01:   0 
+TANH            int8  xnnpack    n=  7710 worst=    0.500 models>1.01:   0 
+TANH            uint8 optimised  n=  7710 worst=    0.500 models>1.01:   0 
+TANH            uint8 reference  n=  7710 worst=    0.500 models>1.01:   0 
+TANH            uint8 xnnpack    n=  7710 worst=    0.500 models>1.01:   0 
+SKIP
+   30 ('ABS', 'uint8', 'optimised', 'tflite/kernels/elementwise.cc:149 Type UINT8 is unsupported by op Abs.Node number 0 (ABS) failed to prepare.')
+   30 ('ABS', 'uint8', 'reference', 'tflite/kernels/elementwise.cc:149 Type UINT8 is unsupported by op Abs.Node number 0 (ABS) failed to prepare.')
+   30 ('ABS', 'uint8', 'xnnpack', 'tflite/kernels/elementwise.cc:149 Type UINT8 is unsupported by op Abs.Node number 0 (ABS) failed to prepare.')
+   30 ('ELU', 'int16', 'optimised', "Didn't find op for builtin opcode 'ELU' version '2'. An older version of this builtin might be supported. Are you using an old TFL")
+   30 ('ELU', 'int16', 'reference', "Didn't find op for builtin opcode 'ELU' version '2'. An older version of this builtin might be supported. Are you using an old TFL")
+   30 ('ELU', 'int16', 'xnnpack', "Didn't find op for builtin opcode 'ELU' version '2'. An older version of this builtin might be supported. Are you using an old TFL")
+   30 ('ELU', 'int8', 'optimised', "Didn't find op for builtin opcode 'ELU' version '2'. An older version of this builtin might be supported. Are you using an old TFL")
+   30 ('ELU', 'int8', 'reference', "Didn't find op for builtin opcode 'ELU' version '2'. An older version of this builtin might be supported. Are you using an old TFL")
+   30 ('ELU', 'int8', 'xnnpack', "Didn't find op for builtin opcode 'ELU' version '2'. An older version of this builtin might be supported. Are you using an old TFL")
+   30 ('ELU', 'uint8', 'optimised', "Didn't find op for builtin opcode 'ELU' version '2'. An older version of this builtin might be supported. Are you using an old TFL")
+   30 ('ELU', 'uint8', 'reference', "Didn't find op for builtin opcode 'ELU' version '2'. An older version of this builtin might be supported. Are you using an old TFL")
+   30 ('ELU', 'uint8', 'xnnpack', "Didn't find op for builtin opcode 'ELU' version '2'. An older version of this builtin might be supported. Are you using an old TFL")
+   30 ('EXP', 'uint8', 'optimised', 'Type 3 is currently not supported by Exp.Node number 0 (EXP) failed to invoke.')
+   30 ('EXP', 'uint8', 'reference', 'Type 3 is currently not supported by Exp.Node number 0 (EXP) failed to invoke.')
+   30 ('EXP', 'uint8', 'xnnpack', 'Type 3 is currently not supported by Exp.Node number 0 (EXP) failed to invoke.')
+   30 ('FLOOR_DIV plain', 'int64', 'optimised', "Type 'INT64' is not supported by floor_div.Node number 0 (FLOOR_DIV) failed to prepare.")
+   30 ('FLOOR_DIV plain', 'int64', 'reference', "Type 'INT64' is not supported by floor_div.Node number 0 (FLOOR_DIV) failed to prepare.")
+   30 ('FLOOR_DIV plain', 'int64', 'xnnpack', "Type 'INT64' is not supported by floor_div.Node number 0 (FLOOR_DIV) failed to prepare.")
+   30 ('FLOOR_DIV plain', 'uint8', 'optimised', "Type 'UINT8' is not supported by floor_div.Node number 0 (FLOOR_DIV) failed to prepare.")
+   30 ('FLOOR_DIV plain', 'uint8', 'reference', "Type 'UINT8' is not supported by floor_div.Node number 0 (FLOOR_DIV) failed to prepare.")
+   30 ('FLOOR_DIV plain', 'uint8', 'xnnpack', "Type 'UINT8' is not supported by floor_div.Node number 0 (FLOOR_DIV) failed to prepare.")
+   30 ('FLOOR_MOD plain', 'uint8', 'optimised', "Type 'UINT8' is not supported by floor_mod.Node number 0 (FLOOR_MOD) failed to prepare.")
+   30 ('FLOOR_MOD plain', 'uint8', 'reference', "Type 'UINT8' is not supported by floor_mod.Node number 0 (FLOOR_MOD) failed to prepare.")
+   30 ('FLOOR_MOD plain', 'uint8', 'xnnpack', "Type 'UINT8' is not supported by floor_mod.Node number 0 (FLOOR_MOD) failed to prepare.")
+   30 ('HARD_SWISH', 'int16', 'optimised', "Didn't find op for builtin opcode 'HARD_SWISH' version '2'. An older version of this builtin might be supported. Are you using an ")
+   30 ('HARD_SWISH', 'int16', 'reference', "Didn't find op for builtin opcode 'HARD_SWISH' version '2'. An older version of this builtin might be supported. Are you using an ")
+   30 ('HARD_SWISH', 'int16', 'xnnpack', "Didn't find op for builtin opcode 'HARD_SWISH' version '2'. An older version of this builtin might be supported. Are you using an ")
+   30 ('HARD_SWISH', 'int8', 'optimised', "Didn't find op for builtin opcode 'HARD_SWISH' version '2'. An older version of this builtin might be supported. Are you using an ")
+   30 ('HARD_SWISH', 'int8', 'reference', "Didn't find op for builtin opcode 'HARD_SWISH' version '2'. An older version of this builtin might be supported. Are you using an ")
+   30 ('HARD_SWISH', 'int8', 'xnnpack', "Didn't find op for builtin opcode 'HARD_SWISH' version '2'. An older version of this builtin might be supported. Are you using an ")
+   30 ('HARD_SWISH', 'uint8', 'optimised', "Didn't find op for builtin opcode 'HARD_SWISH' version '2'. An older version of this builtin might be supported. Are you using an ")
+   30 ('HARD_SWISH', 'uint8', 'reference', "Didn't find op for builtin opcode 'HARD_SWISH' version '2'. An older version of this builtin might be supported. Are you using an ")
+   30 ('HARD_SWISH', 'uint8', 'xnnpack', "Didn't find op for builtin opcode 'HARD_SWISH' version '2'. An older version of this builtin might be supported. Are you using an ")
+   30 ('LOG', 'uint8', 'optimised', 'tflite/kernels/elementwise.cc:149 Type UINT8 is unsupported by op Log.Node number 0 (LOG) failed to prepare.')
+   30 ('LOG', 'uint8', 'reference', 'tflite/kernels/elementwise.cc:149 Type UINT8 is unsupported by op Log.Node number 0 (LOG) failed to prepare.')
+   30 ('LOG', 'uint8', 'xnnpack', 'tflite/kernels/elementwise.cc:149 Type UINT8 is unsupported by op Log.Node number 0 (LOG) failed to prepare.')
+   30 ('NEG', 'int16', 'optimised', "Didn't find op for builtin opcode 'NEG' version '2'. An older version of this builtin might be supported. Are you using an old TFL")
+   30 ('NEG', 'int16', 'reference', "Didn't find op for builtin opcode 'NEG' version '2'. An older version of this builtin might be supported. Are you using an old TFL")
+   30 ('NEG', 'int16', 'xnnpack', "Didn't find op for builtin opcode 'NEG' version '2'. An older version of this builtin might be supported. Are you using an old TFL")
+   30 ('NEG', 'int8', 'optimised', "Didn't find op for builtin opcode 'NEG' version '2'. An older version of this builtin might be supported. Are you using an old TFL")
+   30 ('NEG', 'int8', 'reference', "Didn't find op for builtin opcode 'NEG' version '2'. An older version of this builtin might be supported. Are you using an old TFL")
+   30 ('NEG', 'int8', 'xnnpack', "Didn't find op for builtin opcode 'NEG' version '2'. An older version of this builtin might be supported. Are you using an old TFL")
+   30 ('NEG', 'uint8', 'optimised', "Didn't find op for builtin opcode 'NEG' version '2'. An older version of this builtin might be supported. Are you using an old TFL")
+   30 ('NEG', 'uint8', 'reference', "Didn't find op for builtin opcode 'NEG' version '2'. An older version of this builtin might be supported. Are you using an old TFL")
+   30 ('NEG', 'uint8', 'xnnpack', "Didn't find op for builtin opcode 'NEG' version '2'. An older version of this builtin might be supported. Are you using an old TFL")
+   30 ('RELU_N1_TO_1', 'int16', 'optimised', "Didn't find op for builtin opcode 'RELU_N1_TO_1' version '2'. An older version of this builtin might be supported. Are you using a")
+   30 ('RELU_N1_TO_1', 'int16', 'reference', "Didn't find op for builtin opcode 'RELU_N1_TO_1' version '2'. An older version of this builtin might be supported. Are you using a")
+   30 ('RELU_N1_TO_1', 'int16', 'xnnpack', "Didn't find op for builtin opcode 'RELU_N1_TO_1' version '2'. An older version of this builtin might be supported. Are you using a")
+   30 ('RELU_N1_TO_1', 'int8', 'optimised', "Didn't find op for builtin opcode 'RELU_N1_TO_1' version '2'. An older version of this builtin might be supported. Are you using a")
+   30 ('RELU_N1_TO_1', 'int8', 'reference', "Didn't find op for builtin opcode 'RELU_N1_TO_1' version '2'. An older version of this builtin might be supported. Are you using a")
+   30 ('RELU_N1_TO_1', 'int8', 'xnnpack', "Didn't find op for builtin opcode 'RELU_N1_TO_1' version '2'. An older version of this builtin might be supported. Are you using a")
+   30 ('RELU_N1_TO_1', 'uint8', 'optimised', "Didn't find op for builtin opcode 'RELU_N1_TO_1' version '2'. An older version of this builtin might be supported. Are you using a")
+   30 ('RELU_N1_TO_1', 'uint8', 'reference', "Didn't find op for builtin opcode 'RELU_N1_TO_1' version '2'. An older version of this builtin might be supported. Are you using a")
+   30 ('RELU_N1_TO_1', 'uint8', 'xnnpack', "Didn't find op for builtin opcode 'RELU_N1_TO_1' version '2'. An older version of this builtin might be supported. Are you using a")
+   30 ('RSQRT', 'uint8', 'optimised', 'tflite/kernels/elementwise.cc:149 Type UINT8 is unsupported by op Rsqrt.Node number 0 (RSQRT) failed to prepare.')
+   30 ('RSQRT', 'uint8', 'reference', 'tflite/kernels/elementwise.cc:149 Type UINT8 is unsupported by op Rsqrt.Node number 0 (RSQRT) failed to prepare.')
+   30 ('RSQRT', 'uint8', 'xnnpack', 'tflite/kernels/elementwise.cc:149 Type UINT8 is unsupported by op Rsqrt.Node number 0 (RSQRT) failed to prepare.')
+   30 ('SQRT', 'uint8', 'optimised', 'tflite/kernels/elementwise.cc:149 Type UINT8 is unsupported by op Sqrt.Node number 0 (SQRT) failed to prepare.')
+   30 ('SQRT', 'uint8', 'reference', 'tflite/kernels/elementwise.cc:149 Type UINT8 is unsupported by op Sqrt.Node number 0 (SQRT) failed to prepare.')
+   30 ('SQRT', 'uint8', 'xnnpack', 'tflite/kernels/elementwise.cc:149 Type UINT8 is unsupported by op Sqrt.Node number 0 (SQRT) failed to prepare.')
+   30 ('SQUARED_DIFFERENCE', 'int16', 'optimised', 'SquaredDifference only supports FLOAT32 and INT32 now, got 7.Node number 0 (SQUARED_DIFFERENCE) failed to invoke.')
+   30 ('SQUARED_DIFFERENCE', 'int16', 'reference', 'SquaredDifference only supports FLOAT32 and INT32 now, got 7.Node number 0 (SQUARED_DIFFERENCE) failed to invoke.')
+   30 ('SQUARED_DIFFERENCE', 'int16', 'xnnpack', 'SquaredDifference only supports FLOAT32 and INT32 now, got 7.Node number 0 (SQUARED_DIFFERENCE) failed to invoke.')
+   30 ('SQUARED_DIFFERENCE', 'uint8', 'optimised', 'SquaredDifference only supports FLOAT32 and INT32 now, got 3.Node number 0 (SQUARED_DIFFERENCE) failed to invoke.')
+   30 ('SQUARED_DIFFERENCE', 'uint8', 'reference', 'SquaredDifference only supports FLOAT32 and INT32 now, got 3.Node number 0 (SQUARED_DIFFERENCE) failed to invoke.')
+   30 ('SQUARED_DIFFERENCE', 'uint8', 'xnnpack', 'SquaredDifference only supports FLOAT32 and INT32 now, got 3.Node number 0 (SQUARED_DIFFERENCE) failed to invoke.')

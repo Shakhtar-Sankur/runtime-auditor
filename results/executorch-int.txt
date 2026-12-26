@@ -1,0 +1,17 @@
+pow int64 x -> 173 checked, 77 wrong [(0, 900450186894289455, 900450186894289408), (4, -1408320422220276013, -1408320422220275968)] torch.int64
+floor_divide int8 edge -> 0 checked, 0 wrong  torch.int8
+floor_divide int32 edge -> 0 checked, 0 wrong  torch.int32
+floor_divide int64 edge -> 0 checked, 0 wrong  torch.int64
+div_trunc int8 edge -> 0 checked, 0 wrong  torch.int8
+div_trunc int32 edge -> 0 checked, 0 wrong  torch.int32
+div_trunc int64 edge -> 0 checked, 0 wrong  torch.int64
+div_floor int8 edge -> 0 checked, 0 wrong  torch.int8
+div_floor int32 edge -> 0 checked, 0 wrong  torch.int32
+div_floor int64 edge -> 0 checked, 0 wrong  torch.int64
+remainder int8 edge -> 4 checked, 0 wrong  torch.int8
+remainder int32 edge -> 4 checked, 0 wrong  torch.int32
+remainder int64 edge -> 4 checked, 0 wrong  torch.int64
+fmod int8 edge -> 4 checked, 0 wrong  torch.int8
+fmod int32 edge -> 4 checked, 0 wrong  torch.int32
+fmod int64 edge -> 4 checked, 0 wrong  torch.int64
+exact comparisons 18123
