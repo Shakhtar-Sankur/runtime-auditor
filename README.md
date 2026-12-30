@@ -1,4 +1,8 @@
+<img src="assets/banner.jpg" alt="Runtime Auditor: 1.6 million results from on-device AI engines compared with exact answers" width="100%">
+
 # Runtime Auditor
+
+By **[Sankur Kundu](https://shakhtar-sankur.github.io)**
 
 Phones, laptops and cars run AI models through a small number of on-device engines. This project checks the arithmetic inside four of them against exact answers: Google LiteRT, Apple MLX, Meta ExecuTorch and Microsoft ONNX Runtime.
 
