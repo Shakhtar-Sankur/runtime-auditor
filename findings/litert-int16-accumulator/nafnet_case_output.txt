@@ -1,0 +1,39 @@
+blurry.jpg: 720 x 1280; float output against the input 42.7 dB (a sharp photo should come back almost unchanged)
+released LiteRT kernels on the real activations of decoders.3.0.sca.0 (720 x 1280), channels [30]
+  correct                     [3121]
+  AVERAGE_POOL_2D reference   [-1539]
+  AVERAGE_POOL_2D optimised   [-1539]
+  AVERAGE_POOL_2D xnnpack     [-1539]
+  MEAN reference              [-1539]
+  MEAN optimised              [-1539]
+  MEAN xnnpack                [-1539]
+output against float: int16 averages with an exact total 95.2 dB, with an int32 total 52.0 dB
+  passed 2^31: decoders.3.0.sca.0, 1 of 32 channels, 921600 values each
+
+photo-28.jpg: 2000 x 3008; float output against the input 30.1 dB (a sharp photo should come back almost unchanged)
+released LiteRT kernels on the real activations of encoders.0.0.sca.0 (2000 x 3008), channels [3, 5, 7, 15, 17, 26, 27, 28, 30]
+  correct                     [-1076, 755, -1001, 467, -443, 551, -490, 439, -559]
+  AVERAGE_POOL_2D reference   [351, 41, -287, -247, 271, -163, 224, -274, 155]
+  AVERAGE_POOL_2D optimised   [351, 41, -287, -247, 271, -163, 224, -274, 155]
+  AVERAGE_POOL_2D xnnpack     [351, 41, -287, -247, 271, -163, 224, -274, 155]
+  MEAN reference              [351, 41, -287, -247, 271, -163, 224, -274, 155]
+  MEAN optimised              [351, 41, -287, -247, 271, -163, 224, -274, 155]
+  MEAN xnnpack                [351, 41, -287, -247, 271, -163, 224, -274, 155]
+output against float: int16 averages with an exact total 81.4 dB, with an int32 total 8.9 dB
+  passed 2^31: encoders.0.0.sca.0, 9 of 32 channels, 6016000 values each
+  passed 2^31: decoders.1.0.sca.0, 3 of 128 channels, 376000 values each
+  passed 2^31: decoders.2.0.sca.0, 2 of 64 channels, 1504000 values each
+  passed 2^31: decoders.3.0.sca.0, 26 of 32 channels, 6016000 values each
+photo-42.jpg: 2000 x 3008; float output against the input 39.2 dB (a sharp photo should come back almost unchanged)
+released LiteRT kernels on the real activations of encoders.0.0.sca.0 (2000 x 3008), channels [5, 10, 11, 17, 23, 27, 28, 29, 30]
+  correct                     [926, 383, 437, -458, -653, -507, 746, -533, -709]
+  AVERAGE_POOL_2D reference   [212, -331, -276, 256, 61, 207, 32, 181, 5]
+  AVERAGE_POOL_2D optimised   [212, -331, -276, 256, 61, 207, 32, 181, 5]
+  AVERAGE_POOL_2D xnnpack     [212, -331, -276, 256, 61, 207, 32, 181, 5]
+  MEAN reference              [212, -331, -276, 256, 61, 207, 32, 181, 5]
+  MEAN optimised              [212, -331, -276, 256, 61, 207, 32, 181, 5]
+  MEAN xnnpack                [212, -331, -276, 256, 61, 207, 32, 181, 5]
+output against float: int16 averages with an exact total 81.7 dB, with an int32 total 37.2 dB
+  passed 2^31: encoders.0.0.sca.0, 9 of 32 channels, 6016000 values each
+  passed 2^31: decoders.2.0.sca.0, 2 of 64 channels, 1504000 values each
+  passed 2^31: decoders.3.0.sca.0, 9 of 32 channels, 6016000 values each
